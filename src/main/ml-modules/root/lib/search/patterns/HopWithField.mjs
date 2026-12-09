@@ -45,16 +45,18 @@ class HopWithField extends HopBase {
           cts.tripleRangeQuery(
             [],
             expandPredicates(termConfig.getPredicates()),
-            fn.insertBefore(
-              cts.values(
-                cts.iriReference(),
-                '',
-                ['eager', 'concurrent'],
-                cts.documentQuery(childId),
-              ),
-              0,
-              sem.iri('/does/not/exist'),
-            ),
+            fn
+              .insertBefore(
+                cts.values(
+                  cts.iriReference(),
+                  '',
+                  ['eager', 'concurrent'],
+                  cts.documentQuery(childId),
+                ),
+                0,
+                sem.iri('/does/not/exist'),
+              )
+              .toArray(),
             '=',
             termSearchOptions,
             termWeight,
@@ -81,16 +83,18 @@ class HopWithField extends HopBase {
             cts.tripleRangeQuery(
               [],
               expandPredicates(termConfig.getPredicates()),
-              fn.insertBefore(
-                cts.values(
-                  cts.iriReference(),
-                  '',
-                  ['eager', 'concurrent'],
-                  innerCts,
-                ),
-                0,
-                sem.iri('/does/not/exist'),
-              ),
+              fn
+                .insertBefore(
+                  cts.values(
+                    cts.iriReference(),
+                    '',
+                    ['eager', 'concurrent'],
+                    innerCts,
+                  ),
+                  0,
+                  sem.iri('/does/not/exist'),
+                )
+                .toArray(),
               '=',
               termSearchOptions,
               termWeight,

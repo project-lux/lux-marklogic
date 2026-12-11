@@ -2,6 +2,8 @@
 
 All changes to the MarkLogic (backend) portion of LUX capable of impacting the runtime experience will be documented in this file.  These are to include software, configuration, and environment changes.
 
+## v4.8.0 - 2026-01-04
+
 ## v4.7.0 - 2026-12-07
 ### Added
 - Added Collection and Responsible Unit facets for Collection results ([#461](https://github.com/project-lux/lux-marklogic/issues/461))
